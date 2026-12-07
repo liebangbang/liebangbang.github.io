@@ -522,6 +522,12 @@
     .writing-card { background: transparent; }
     .photo-note { background: var(--paper); border: 1px solid var(--line); }
 
+
+    html[lang="en"] .hero h1 { font-size: clamp(30px, 3.5vw, 46px); }
+    @media (max-width: 600px) {
+      html[lang="en"] .hero h1 { font-size: clamp(22px, 6.2vw, 30px); }
+    }
+
   </style>
   <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -549,7 +555,7 @@
       <div class="shell hero-layout">
         <div class="reveal">
           <p class="eyebrow" data-zh="B&amp;B Group 创始人 · 人才与组织" data-en="Founder, B&amp;B Group · Talent &amp; organizations">B&amp;B Group 创始人 · 人才与组织</p>
-          <h1 id="hero-title"><span class="hero-title-line" data-zh="更好的工作，始于" data-en="Better work begins">更好的工作，始于</span><span class="hero-title-line" data-zh="真正的理解。" data-en="with understanding.">真正的理解。</span></h1>
+          <h1 id="hero-title"><span class="hero-title-line" data-zh="人才与组织，" data-en="People and organizations">人才与组织，</span><span class="hero-title-line" data-zh="彼此看见。" data-en="see one another.">彼此看见。</span></h1>
           <p class="hero-name">魏彦卿 <span style="color:var(--muted);font-weight:400">Yanqing Wei</span></p>
           <p class="hero-copy" data-zh="我长期从事人才寻访、雇主品牌与职业发展服务，关注人如何工作、组织如何成长，以及双方如何找到彼此。" data-en="I work across executive search, employer brand, and career development—helping people and organizations understand one another and find the right fit.">我长期从事人才寻访、雇主品牌与职业发展服务，关注人如何工作、组织如何成长，以及双方如何找到彼此。</p>
           <div class="hero-actions">
