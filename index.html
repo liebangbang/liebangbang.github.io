@@ -403,6 +403,70 @@
       *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
       .js .reveal { opacity: 1; transform: none; }
     }
+
+    /* Layout refinement: clearer hierarchy, calmer spacing, and sturdier mobile navigation. */
+    :root { --content: 1080px; }
+    .nav { min-height: 70px; }
+    .nav-right { gap: 22px; }
+    .nav-links { gap: 22px; }
+    .hero-layout { gap: 68px; }
+    .hero-photo-wrap { max-width: 390px; }
+    .section { padding: 84px 0; }
+    .section-heading {
+      display: block;
+      max-width: 850px;
+      margin-bottom: 38px;
+    }
+    .section-heading > div { margin-bottom: 16px; }
+    .section-heading .section-index { margin-bottom: 13px; }
+    .section-heading .section-lede { max-width: 720px; }
+    .about-grid { grid-template-columns: minmax(230px, .72fr) minmax(0, 1.28fr); gap: 58px; }
+    .about-aside { position: sticky; top: 98px; }
+    .practice-grid { gap: 16px; border-top: 0; }
+    .practice-card, .practice-card + .practice-card {
+      min-height: 275px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+    }
+    .practice-card h3 { margin-top: 34px; font-size: 24px; }
+    .belief-layout { gap: 68px; }
+    .timeline-row { grid-template-columns: 145px minmax(190px, .7fr) minmax(0, 1.3fr); }
+    .writing-grid { gap: 14px; }
+    .writing-card { min-height: 205px; padding: 22px; }
+    .contact-section { padding: 78px 0; }
+
+    @media (max-width: 800px) {
+      .hero-layout { gap: 34px; }
+      .hero-photo-wrap { max-width: 280px; }
+      .section { padding: 68px 0; }
+      .section-heading { margin-bottom: 30px; }
+      .about-grid { gap: 32px; }
+      .practice-card, .practice-card + .practice-card { min-height: 0; }
+      .practice-card h3 { margin-top: 20px; }
+      .timeline-row { grid-template-columns: 112px minmax(150px, .8fr) minmax(0, 1.2fr); }
+    }
+    @media (max-width: 600px) {
+      .nav { align-items: center; }
+      .nav-right { width: 100%; justify-content: space-between; gap: 8px; }
+      .nav-links { flex: 1; justify-content: space-between; gap: 8px; }
+      .nav-links a { font-size: 11px; white-space: nowrap; }
+      .language { flex: 0 0 auto; }
+      .hero-layout { gap: 30px; }
+      .section { padding: 58px 0; }
+      .section-heading { display: block; margin-bottom: 28px; }
+      .section-heading > div { margin-bottom: 13px; }
+      .section-heading .section-lede { font-size: 16px; }
+      .about-grid { gap: 20px; }
+      .about-aside { position: static; }
+      .practice-grid { gap: 10px; }
+      .practice-card, .practice-card + .practice-card { padding: 20px; }
+      .practice-card h3 { margin: 18px 0 10px; }
+      .belief-layout { gap: 24px; }
+      .writing-grid { gap: 10px; }
+      .writing-card { min-height: 165px; padding: 18px; }
+    }
+
   </style>
   <script>document.documentElement.classList.add("js");</script>
 </head>
