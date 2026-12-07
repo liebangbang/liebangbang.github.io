@@ -1,463 +1,630 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yanqing Wei | Founder, B&amp;B Group</title>
-    <meta name="description" content="Yanqing Wei is the founder of B&B Group, working at the intersection of talent, technology and the future of work.">
-    <meta name="theme-color" content="#f7f6f2">
-    <meta property="og:type" content="profile">
-    <meta property="og:title" content="Yanqing Wei | Founder, B&amp;B Group">
-    <meta property="og:description" content="Talent, technology and the future of work."
-    >
-    <meta property="og:image" content="https://liebangbang.github.io/assets/yanqing-wei.jpg">
-    <link rel="icon" href="assets/bb-group-favicon.png" type="image/png">
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Yanqing Wei",
-        "jobTitle": "Founder, B&B Group",
-        "url": "https://liebangbang.github.io/",
-        "image": "https://liebangbang.github.io/assets/yanqing-wei.jpg",
-        "worksFor": {
-            "@type": "Organization",
-            "name": "B&B Group",
-            "url": "https://bestlinkbest.com/"
-        },
-        "sameAs": [
-            "https://www.linkedin.com/in/weiyanqing",
-            "https://bestlinkbest.com/"
-        ]
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ed">
+  <meta name="description" content="魏彦卿，B&B Group 创始人。关注人才、雇主品牌与职业发展，让人和组织在真实中彼此看见。">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="魏彦卿 Yanqing Wei｜人才与组织实践">
+  <meta property="og:description" content="更好的工作，始于真正的理解。">
+  <meta property="og:image" content="https://liebangbang.github.io/assets/yanqing-wei.jpg">
+  <title>魏彦卿 Yanqing Wei｜人才与组织实践</title>
+  <link rel="icon" href="assets/bb-group-favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "魏彦卿",
+    "alternateName": "Yanqing Wei",
+    "jobTitle": "Founder, B&B Group",
+    "url": "https://weiyanqing.net/",
+    "image": "https://liebangbang.github.io/assets/yanqing-wei.jpg",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "B&B Group",
+      "url": "https://bestlinkbest.com/"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/weiyanqing/",
+      "https://github.com/liebangbang",
+      "https://bestlinkbest.com/"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --paper: #f5f3ed;
+      --surface: #fffefa;
+      --ink: #1e2925;
+      --muted: #68736c;
+      --line: #d9ded5;
+      --green: #214c3d;
+      --green-soft: #e7eee5;
+      --lime: #d8ed9c;
+      --orange: #e88b56;
+      --serif: "Noto Serif SC", Georgia, "Songti SC", serif;
+      --sans: "DM Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      --content: 1160px;
     }
-    </script>
-    <style>
-        :root {
-            --paper: #f7f6f2;
-            --surface: #ffffff;
-            --ink: #171717;
-            --muted: #66645f;
-            --line: #d8d6d0;
-            --accent: #315e87;
-            --content: 1180px;
-        }
 
-        * { box-sizing: border-box; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 16px/1.7 var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    img { display: block; max-width: 100%; }
+    button { font: inherit; }
+    .shell { width: min(calc(100% - 40px), var(--content)); margin: 0 auto; }
 
-        html { scroll-behavior: smooth; }
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(245, 243, 237, .92);
+      border-bottom: 1px solid rgba(217, 222, 213, .8);
+      backdrop-filter: blur(14px);
+    }
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .wordmark { text-decoration: none; line-height: 1.2; }
+    .wordmark strong { display: block; font-size: 15px; letter-spacing: .02em; }
+    .wordmark span { display: block; margin-top: 5px; color: var(--muted); font-size: 10px; letter-spacing: .15em; text-transform: uppercase; }
+    .nav-right { display: flex; align-items: center; gap: 28px; }
+    .nav-links { display: flex; gap: 26px; align-items: center; }
+    .nav-links a { color: var(--muted); font-size: 13px; text-decoration: none; transition: color .2s ease; }
+    .nav-links a:hover { color: var(--green); }
+    .language {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 7px 12px;
+      color: var(--green);
+      background: transparent;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .language:hover { background: var(--green-soft); }
 
-        body {
-            margin: 0;
-            color: var(--ink);
-            background: var(--paper);
-            font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-            font-size: 16px;
-            line-height: 1.6;
-            letter-spacing: 0;
-            -webkit-font-smoothing: antialiased;
-        }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      min-height: 690px;
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 560px;
+      height: 560px;
+      top: 60px;
+      right: -100px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(216,237,156,.52), rgba(216,237,156,0) 70%);
+      pointer-events: none;
+    }
+    .hero-layout {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr);
+      gap: 80px;
+      align-items: center;
+      padding: 84px 0 94px;
+    }
+    .eyebrow, .section-index {
+      margin: 0 0 20px;
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 710px;
+      margin-bottom: 18px;
+      font: 500 clamp(44px, 5.4vw, 76px)/1.18 var(--serif);
+      letter-spacing: -.045em;
+    }
+    .hero-name {
+      margin: 0 0 22px;
+      color: var(--green);
+      font: 600 20px/1.4 var(--sans);
+      letter-spacing: .02em;
+    }
+    .hero-copy {
+      max-width: 620px;
+      margin: 0;
+      color: #59655d;
+      font: 400 clamp(17px, 1.8vw, 21px)/1.9 var(--serif);
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .button {
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 18px;
+      border: 1px solid var(--green);
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      transition: transform .2s ease, background .2s ease, color .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { color: white; background: var(--green); }
+    .button-primary:hover { background: #173c30; }
+    .button-secondary { color: var(--green); background: transparent; }
+    .button-secondary:hover { background: var(--green-soft); }
+    .hero-photo-wrap { position: relative; max-width: 440px; justify-self: end; }
+    .hero-photo-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 18px -18px -18px 18px;
+      border: 1px solid rgba(33,76,61,.42);
+      z-index: 0;
+    }
+    .hero-image {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      aspect-ratio: .88;
+      object-fit: cover;
+      object-position: center 18%;
+      background: #e8e5dc;
+      filter: saturate(.82);
+    }
+    .photo-note {
+      position: absolute;
+      right: -22px;
+      bottom: 28px;
+      z-index: 2;
+      padding: 12px 15px;
+      color: var(--ink);
+      background: var(--lime);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .07em;
+      transform: rotate(-3deg);
+    }
 
-        a { color: inherit; }
+    .ticker {
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+      background: var(--green);
+      color: white;
+    }
+    .ticker-inner {
+      min-height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(16px, 4vw, 48px);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .ticker-dot { color: var(--lime); font-size: 18px; }
 
-        img { max-width: 100%; }
+    .section { padding: 104px 0; border-bottom: 1px solid var(--line); }
+    .section-heading {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      gap: 70px;
+      align-items: end;
+      margin-bottom: 52px;
+    }
+    .section h2 {
+      max-width: 800px;
+      margin-bottom: 0;
+      font: 500 clamp(34px, 4.2vw, 54px)/1.26 var(--serif);
+      letter-spacing: -.035em;
+    }
+    .section-lede {
+      max-width: 600px;
+      margin: 0;
+      color: var(--muted);
+      font: 400 18px/1.9 var(--serif);
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(250px, .65fr) minmax(0, 1.35fr);
+      gap: 80px;
+      align-items: start;
+    }
+    .about-aside {
+      padding: 25px;
+      background: var(--green-soft);
+      border-radius: 2px;
+    }
+    .about-aside strong { display: block; margin-bottom: 9px; font: 500 22px/1.5 var(--serif); }
+    .about-aside p { margin: 0; color: var(--muted); font-size: 13px; }
+    .about-copy { max-width: 760px; color: #58645c; font: 400 18px/2 var(--serif); }
+    .about-copy p:last-child { margin-bottom: 0; }
+    .about-copy strong { color: var(--ink); font-weight: 600; }
 
-        .shell {
-            width: min(calc(100% - 40px), var(--content));
-            margin: 0 auto;
-        }
+    .practice-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
+    .practice-card {
+      min-height: 300px;
+      padding: 29px 28px 32px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .practice-card + .practice-card { padding-left: 28px; border-left: 1px solid var(--line); }
+    .practice-number { color: var(--orange); font-size: 12px; font-weight: 700; letter-spacing: .1em; }
+    .practice-card h3 { margin: 45px 0 14px; font: 500 27px/1.4 var(--serif); }
+    .practice-card p { max-width: 330px; margin: 0; color: var(--muted); font-size: 14px; line-height: 1.9; }
+    .practice-tag { display: inline-block; margin-top: 23px; padding: 6px 9px; border-radius: 2px; background: var(--green-soft); color: var(--green); font-size: 10px; font-weight: 700; letter-spacing: .07em; }
 
-        .site-header {
-            border-bottom: 1px solid var(--line);
-            background: var(--paper);
-        }
+    .belief-section { background: var(--green); color: white; }
+    .belief-section .section-index { color: var(--lime); }
+    .belief-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, .75fr); gap: 90px; align-items: center; }
+    .belief-section h2 { max-width: 690px; }
+    .belief-copy { color: rgba(255,255,255,.76); font: 400 17px/2 var(--serif); }
+    .belief-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid rgba(255,255,255,.24); }
+    .belief-list li { display: flex; gap: 17px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.24); font-size: 14px; }
+    .belief-list span { color: var(--lime); font-size: 11px; font-weight: 700; }
 
-        .nav {
-            min-height: 76px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 28px;
-        }
+    .timeline { border-top: 1px solid var(--line); }
+    .timeline-row {
+      display: grid;
+      grid-template-columns: 160px minmax(220px, .75fr) minmax(0, 1.25fr);
+      gap: 28px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: start;
+    }
+    .timeline-time { color: var(--green); font-size: 12px; font-weight: 700; letter-spacing: .04em; }
+    .timeline-row h3 { margin: 0; font: 500 20px/1.5 var(--serif); }
+    .timeline-row p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
 
-        .logo { display: inline-flex; align-items: center; flex: 0 0 auto; }
+    .writing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .writing-card {
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 23px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      text-decoration: none;
+      transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+    }
+    .writing-card:hover { transform: translateY(-4px); border-color: var(--green); box-shadow: 0 14px 30px rgba(30,41,37,.06); }
+    .writing-meta { color: var(--green); font-size: 10px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .writing-card h3 { margin: 30px 0 16px; font: 500 23px/1.5 var(--serif); }
+    .writing-arrow { align-self: end; color: var(--orange); font-size: 22px; }
+    .writing-more { margin-top: 20px; }
 
-        .logo img {
-            display: block;
-            width: 180px;
-            height: auto;
-            mix-blend-mode: multiply;
-        }
+    .contact-section { padding: 92px 0; background: var(--green-soft); }
+    .contact-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, .8fr); gap: 70px; align-items: end; }
+    .contact-section h2 { max-width: 700px; margin: 0 0 20px; font: 500 clamp(36px, 4.4vw, 58px)/1.25 var(--serif); }
+    .contact-copy { max-width: 650px; margin: 0; color: var(--muted); font: 400 17px/1.9 var(--serif); }
+    .contact-list { border-top: 1px solid #cbd5ca; }
+    .contact-link {
+      min-height: 55px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 0 4px;
+      border-bottom: 1px solid #cbd5ca;
+      text-decoration: none;
+      font-size: 13px;
+    }
+    .contact-link span { color: var(--muted); }
+    .contact-link strong { color: var(--green); font-size: 13px; }
+    .contact-link:hover strong { color: #0d3025; text-decoration: underline; }
 
-        .nav-links {
-            display: none;
-            align-items: center;
-            gap: 30px;
-            font-size: 16px;
-            font-weight: 600;
-        }
+    footer { background: var(--paper); }
+    .footer-inner {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+    .footer-links { display: flex; gap: 18px; }
+    .footer-links a { text-decoration: none; }
+    .footer-links a:hover { color: var(--green); }
 
-        .nav-links a { text-decoration: none; }
+    .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .65s ease, transform .65s ease; }
+    .js .reveal.is-visible { opacity: 1; transform: translateY(0); }
+    :focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
 
-        .nav-links a:hover,
-        .nav-links a:focus-visible { color: var(--accent); }
-
-        .nav-back {
-            display: inline-flex;
-            min-height: 38px;
-            align-items: center;
-            padding: 0 14px;
-            border: 1px solid var(--ink);
-            border-radius: 4px;
-            font-size: 14px;
-            font-weight: 650;
-            text-decoration: none;
-        }
-
-        .hero {
-            min-height: calc(100svh - 76px);
-            display: flex;
-            align-items: center;
-            border-bottom: 1px solid var(--line);
-        }
-
-        .hero-layout {
-            display: grid;
-            gap: 56px;
-            align-items: center;
-            padding: 84px 0;
-        }
-
-        .eyebrow,
-        .section-index {
-            margin: 0 0 22px;
-            color: var(--accent);
-            font-size: 12px;
-            font-weight: 750;
-            line-height: 1.4;
-            text-transform: uppercase;
-        }
-
-        h1,
-        h2,
-        h3,
-        p { margin-top: 0; }
-
-        h1 {
-            max-width: 760px;
-            margin-bottom: 28px;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 52px;
-            font-weight: 500;
-            line-height: 1.08;
-        }
-
-        .hero-name {
-            margin: 0 0 22px;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 26px;
-        }
-
-        .hero-copy {
-            max-width: 690px;
-            margin-bottom: 30px;
-            color: var(--muted);
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 23px;
-            line-height: 1.5;
-        }
-
-        .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-
-        .button {
-            min-height: 44px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 0 18px;
-            border: 1px solid var(--ink);
-            border-radius: 4px;
-            font-size: 15px;
-            font-weight: 650;
-            text-decoration: none;
-        }
-
-        .button-primary { background: var(--ink); color: var(--surface); }
-
-        .button-secondary { background: transparent; color: var(--ink); }
-
-        .button:hover,
-        .button:focus-visible { border-color: var(--accent); color: var(--accent); }
-
-        .hero-image {
-            width: 100%;
-            aspect-ratio: 1 / 1;
-            display: block;
-            object-fit: cover;
-            object-position: center top;
-            border: 1px solid var(--line);
-        }
-
-        .section {
-            padding: 92px 0;
-            border-bottom: 1px solid var(--line);
-        }
-
-        .intro-grid,
-        .experience-grid,
-        .contact-grid {
-            display: grid;
-            gap: 56px;
-        }
-
-        .section h2 {
-            max-width: 920px;
-            margin-bottom: 36px;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 44px;
-            font-weight: 500;
-            line-height: 1.1;
-        }
-
-        .intro-copy,
-        .section-lede,
-        .experience-copy,
-        .contact-copy {
-            max-width: 700px;
-            margin: 0;
-            color: var(--muted);
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 23px;
-            line-height: 1.5;
-        }
-
-        .intro-copy strong { color: var(--ink); }
-
-        .practice-list,
-        .timeline,
-        .contact-list { border-top: 1px solid var(--line); }
-
-        .practice-row {
-            display: grid;
-            gap: 20px;
-            padding: 30px 0;
-            border-bottom: 1px solid var(--line);
-        }
-
-        .practice-number,
-        .timeline-time {
-            color: var(--accent);
-            font-size: 13px;
-            font-weight: 750;
-        }
-
-        .practice-row h3 {
-            margin: 0 0 8px;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 28px;
-            font-weight: 500;
-        }
-
-        .practice-row p,
-        .timeline-row p {
-            margin: 0;
-            color: var(--muted);
-        }
-
-        .timeline-row {
-            display: grid;
-            gap: 10px;
-            padding: 25px 0;
-            border-bottom: 1px solid var(--line);
-        }
-
-        .timeline-row h3 { margin: 0 0 3px; font-size: 18px; }
-
-        #practice-title { max-width: none; }
-
-        .focus-line {
-            max-width: 700px;
-            margin: 24px 0 0;
-            color: var(--accent);
-            font-size: 15px;
-            font-weight: 700;
-            line-height: 1.6;
-        }
-
-        .contact-list { display: grid; }
-
-        .contact-link {
-            min-height: 58px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 18px;
-            padding: 0 16px;
-            border-bottom: 1px solid var(--line);
-            text-decoration: none;
-        }
-
-        .contact-link span { color: var(--muted); }
-
-        .contact-link strong { font-size: 15px; }
-
-        .contact-link:hover,
-        .contact-link:focus-visible { color: var(--accent); }
-
-        footer { border-top: 1px solid var(--line); }
-
-        .footer-inner {
-            min-height: 76px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 20px;
-            color: var(--muted);
-            font-size: 13px;
-        }
-
-        .footer-inner a { color: var(--ink); text-decoration: none; }
-
-        :focus-visible { outline: 3px solid rgba(49, 94, 135, 0.35); outline-offset: 4px; }
-
-        @media (min-width: 760px) {
-            .shell { width: min(calc(100% - 72px), var(--content)); }
-
-            .nav-links { display: flex; }
-
-            .nav-back { display: none; }
-
-            .hero-layout { grid-template-columns: minmax(0, 1.3fr) minmax(320px, 0.7fr); gap: 88px; }
-
-            h1 { font-size: 72px; }
-
-            #practice-title {
-                font-size: 40px;
-                white-space: nowrap;
-            }
-
-            .intro-grid,
-            .experience-grid,
-            .contact-grid { grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.6fr); gap: 88px; }
-
-            .practice-row { grid-template-columns: 72px 0.9fr 1.65fr; align-items: center; gap: 28px; min-height: 150px; }
-
-            .timeline-row { grid-template-columns: 128px 1fr; gap: 24px; }
-
-            .contact-grid { align-items: end; }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-        }
-    </style>
+    @media (max-width: 800px) {
+      .nav { min-height: 68px; }
+      .nav-links { gap: 15px; }
+      .nav-links a { font-size: 12px; }
+      .hero { min-height: auto; }
+      .hero-layout { grid-template-columns: minmax(0, 1fr) 280px; gap: 38px; padding: 72px 0 82px; }
+      .hero-photo-wrap { max-width: 280px; }
+      .section { padding: 78px 0; }
+      .section-heading, .about-grid, .belief-layout, .contact-layout { gap: 40px; }
+      .practice-grid { grid-template-columns: 1fr; }
+      .practice-card, .practice-card + .practice-card { min-height: auto; padding: 24px 0; border-left: 0; }
+      .practice-card h3 { margin-top: 22px; }
+      .practice-card p { max-width: 600px; }
+      .writing-grid { grid-template-columns: 1fr 1fr; }
+      .timeline-row { grid-template-columns: 120px minmax(160px, .8fr) minmax(0, 1.2fr); gap: 17px; }
+    }
+    @media (max-width: 600px) {
+      .shell { width: min(calc(100% - 32px), var(--content)); }
+      .nav { flex-wrap: wrap; min-height: 66px; padding: 10px 0; }
+      .nav-right { gap: 12px; }
+      .nav-links { gap: 13px; }
+      .nav-links a { font-size: 11px; }
+      .language { padding: 6px 9px; }
+      .hero-layout { display: flex; flex-direction: column-reverse; align-items: stretch; gap: 34px; padding: 48px 0 62px; }
+      .hero-photo-wrap { width: min(74%, 300px); align-self: flex-end; margin-right: 11px; }
+      .hero-photo-wrap::before { inset: 12px -12px -12px 12px; }
+      .photo-note { right: -14px; bottom: 18px; }
+      h1 { font-size: clamp(40px, 12vw, 58px); }
+      .hero-copy { font-size: 17px; }
+      .hero-name { font-size: 18px; margin-bottom: 14px; }
+      .hero-actions { margin-top: 24px; }
+      .ticker-inner { justify-content: flex-start; overflow: hidden; white-space: nowrap; min-height: 48px; font-size: 9px; gap: 17px; }
+      .section { padding: 66px 0; }
+      .section-heading, .about-grid, .belief-layout, .contact-layout { display: grid; grid-template-columns: 1fr; gap: 24px; margin-bottom: 34px; }
+      .section-heading { margin-bottom: 34px; }
+      .section h2 { font-size: 36px; }
+      .section-lede, .about-copy { font-size: 16px; }
+      .about-aside { padding: 20px; }
+      .belief-layout { margin-bottom: 0; }
+      .belief-section .belief-copy { font-size: 16px; }
+      .timeline-row { grid-template-columns: 1fr; gap: 7px; padding: 20px 0; }
+      .timeline-row h3 { font-size: 18px; }
+      .writing-grid { grid-template-columns: 1fr; }
+      .writing-card { min-height: 185px; }
+      .contact-section { padding: 66px 0; }
+      .footer-inner { align-items: flex-start; flex-direction: column; justify-content: center; padding: 20px 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+      .js .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-    <header class="site-header">
-        <div class="shell nav">
-            <a class="logo" href="https://bestlinkbest.com/" aria-label="B&B Group home">
-                <img src="assets/bb-group-logo.png" alt="B&B Group">
-            </a>
-            <nav class="nav-links" aria-label="Primary navigation">
-                <a href="#about">About</a>
-                <a href="#practice">Practice</a>
-                <a href="#experience">Experience</a>
-                <a href="#contact">Contact</a>
-            </nav>
-            <a class="nav-back" href="https://bestlinkbest.com/">B&amp;B Group</a>
+  <header class="site-header">
+    <div class="shell nav">
+      <a class="wordmark" href="#top" aria-label="Yanqing Wei home">
+        <strong>魏彦卿 <span style="display:inline;color:var(--muted);font-weight:400">/ Yanqing Wei</span></strong>
+        <span data-zh="人才与组织实践" data-en="People &amp; organizations">人才与组织实践</span>
+      </a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#about" data-zh="关于我" data-en="About">关于我</a>
+          <a href="#practice" data-zh="我的实践" data-en="Practice">我的实践</a>
+          <a href="#writing" data-zh="观点记录" data-en="Writing">观点记录</a>
+          <a href="#contact" data-zh="联系" data-en="Contact">联系</a>
+        </nav>
+        <button class="language" id="language-toggle" type="button" aria-label="Switch language" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-layout">
+        <div class="reveal">
+          <p class="eyebrow" data-zh="B&amp;B Group 创始人 · 人才与组织" data-en="Founder, B&amp;B Group · Talent &amp; organizations">B&amp;B Group 创始人 · 人才与组织</p>
+          <h1 id="hero-title" data-zh="更好的工作，始于真正的理解。" data-en="Better work begins with understanding.">更好的工作，始于真正的理解。</h1>
+          <p class="hero-name">魏彦卿 <span style="color:var(--muted);font-weight:400">Yanqing Wei</span></p>
+          <p class="hero-copy" data-zh="我长期从事人才寻访、雇主品牌与职业发展服务，关注人如何工作、组织如何成长，以及双方如何找到彼此。" data-en="I work across executive search, employer brand, and career development—helping people and organizations understand one another and find the right fit.">我长期从事人才寻访、雇主品牌与职业发展服务，关注人如何工作、组织如何成长，以及双方如何找到彼此。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#practice"><span data-zh="看看我的实践" data-en="Explore my work">看看我的实践</span><span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="https://www.linkedin.com/in/weiyanqing/" target="_blank" rel="noopener noreferrer" data-zh="LinkedIn 主页" data-en="LinkedIn profile">LinkedIn 主页</a>
+          </div>
         </div>
-    </header>
-
-    <main id="top">
-        <section class="hero" aria-labelledby="hero-title">
-            <div class="shell hero-layout">
-                <div>
-                    <p class="eyebrow">Founder / B&amp;B Group</p>
-                    <h1 id="hero-title">Better work begins with better understanding.</h1>
-                    <p class="hero-name">Yanqing Wei</p>
-                    <p class="hero-copy">Founder of B&amp;B Group, working at the intersection of talent, technology and the future of work.</p>
-                    <div class="hero-actions">
-                        <a class="button button-primary" href="mailto:job@liebangbang.com">Get in touch</a>
-                        <a class="button button-secondary" href="https://bestlinkbest.com/" target="_blank" rel="noopener">Explore B&amp;B Group</a>
-                    </div>
-                </div>
-                <img class="hero-image" src="assets/yanqing-wei.jpg" alt="Yanqing Wei, founder of B&amp;B Group" width="520" height="520">
-            </div>
-        </section>
-
-        <section class="section" id="about" aria-labelledby="about-title">
-            <div class="shell intro-grid">
-                <div>
-                    <p class="section-index">01 / About</p>
-                    <h2 id="about-title">A long-term view of people, work and organizations.</h2>
-                </div>
-                <p class="intro-copy">Yanqing Wei founded B&amp;B Group after more than ten years in recruitment and HR management across Haier, Mengniu and Zepp Health. His work now focuses on executive search, employer brand and career advisory for technology companies and technical professionals.</p>
-            </div>
-        </section>
-
-        <section class="section" id="practice" aria-labelledby="practice-title">
-            <div class="shell">
-                <p class="section-index">02 / Practice</p>
-                <h2 id="practice-title">Three ways to make important decisions clearer.</h2>
-                <div class="practice-list">
-                    <article class="practice-row">
-                        <span class="practice-number">01</span>
-                        <h3>Executive search</h3>
-                        <p>Identifying and connecting research, algorithm, engineering and leadership talent for AI, robotics and frontier technology teams.</p>
-                    </article>
-                    <article class="practice-row">
-                        <span class="practice-number">02</span>
-                        <h3>Employer brand</h3>
-                        <p>Making a company's direction, culture and opportunity clear enough for the right people to trust and engage with it.</p>
-                    </article>
-                    <article class="practice-row">
-                        <span class="practice-number">03</span>
-                        <h3>Career advisory</h3>
-                        <p>Helping technical professionals assess opportunities, prepare for conversations and make more durable career choices.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="experience" aria-labelledby="experience-title">
-            <div class="shell experience-grid">
-                <div>
-                    <p class="section-index">03 / Experience</p>
-                    <h2 id="experience-title">From in-house recruiting to independent talent work.</h2>
-                    <p class="experience-copy">Working close to hiring decisions has shaped a simple approach: understand the real objective of a role, the direction of a person and whether both can create lasting value together.</p>
-                    <p class="focus-line">Focus: foundation models, embodied AI, AI infrastructure, computer vision, robotics and technical leadership.</p>
-                </div>
-                <div class="timeline">
-                    <article class="timeline-row"><div class="timeline-time">2021 - present</div><div><h3>B&amp;B Group · Founder</h3><p>Executive search, employer brand and career advisory.</p></div></article>
-                    <article class="timeline-row"><div class="timeline-time">2019 - 2020</div><div><h3>Zepp Health</h3><p>Recruitment Operations Manager · Beijing.</p></div></article>
-                    <article class="timeline-row"><div class="timeline-time">2018 - 2019</div><div><h3>Mengniu Group</h3><p>Senior Recruiting Manager · Group recruitment.</p></div></article>
-                    <article class="timeline-row"><div class="timeline-time">2015 - 2018</div><div><h3>Haier Group</h3><p>HRM · Recruiting policy, channels and campus hiring.</p></div></article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="contact" aria-labelledby="contact-title">
-            <div class="shell contact-grid">
-                <div>
-                    <p class="section-index">04 / Contact</p>
-                    <h2 id="contact-title">Looking for a key person, or considering your next move?</h2>
-                    <p class="contact-copy">Whether you represent a growing technology company or are taking a serious look at your next opportunity, a direct conversation is a good place to start.</p>
-                </div>
-                <div class="contact-list">
-                    <a class="contact-link" href="mailto:job@liebangbang.com"><span>Email</span><strong>job@liebangbang.com</strong></a>
-                    <a class="contact-link" href="https://www.linkedin.com/in/weiyanqing" target="_blank" rel="noopener"><span>LinkedIn</span><strong>Open profile</strong></a>
-                    <a class="contact-link" href="https://bestlinkbest.com/" target="_blank" rel="noopener"><span>B&amp;B Group</span><strong>Visit website</strong></a>
-                    <a class="contact-link" href="https://liebangbang.github.io/" aria-current="page"><span>Original profile</span><strong>GitHub Pages</strong></a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="shell footer-inner">
-            <span>&copy; 2026 Yanqing Wei · B&amp;B Group</span>
-            <a href="#top">Back to top</a>
+        <div class="hero-photo-wrap reveal">
+          <img class="hero-image" src="assets/yanqing-wei.jpg" alt="魏彦卿 Yanqing Wei" width="520" height="590">
+          <span class="photo-note" data-zh="真实 · 坦诚 · 长期" data-en="Real · Open · Long-term">真实 · 坦诚 · 长期</span>
         </div>
-    </footer>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Areas of focus">
+      <div class="shell ticker-inner">
+        <span data-zh="人才与组织" data-en="Talent &amp; organizations">人才与组织</span><span class="ticker-dot">✳</span>
+        <span data-zh="真实的雇主品牌" data-en="Authentic employer brands">真实的雇主品牌</span><span class="ticker-dot">✳</span>
+        <span data-zh="有价值的工作" data-en="Meaningful work">有价值的工作</span>
+      </div>
+    </div>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-index" data-zh="01 / 关于我" data-en="01 / About">01 / 关于我</p>
+            <h2 id="about-title" data-zh="理解一个人，也理解一个组织。" data-en="Understand the person. Understand the organization.">理解一个人，也理解一个组织。</h2>
+          </div>
+          <p class="section-lede" data-zh="我从企业内部招聘走向创业，持续站在人才与组织的交汇处。每一次好的连接，都从认真理解彼此的真实需求开始。" data-en="I moved from in-house recruiting to building an independent talent business. Good connections begin with understanding what people and organizations truly need.">我从企业内部招聘走向创业，持续站在人才与组织的交汇处。每一次好的连接，都从认真理解彼此的真实需求开始。</p>
+        </div>
+        <div class="about-grid">
+          <aside class="about-aside reveal">
+            <strong data-zh="帮助每个人享受工作的乐趣。" data-en="Helping people enjoy the work they do.">帮助每个人享受工作的乐趣。</strong>
+            <p data-zh="这是 B&amp;B Group 的初心，也是我看待人才服务的出发点。" data-en="This is the purpose behind B&amp;B Group—and the starting point for my work in talent services.">这是 B&amp;B Group 的初心，也是我看待人才服务的出发点。</p>
+          </aside>
+          <div class="about-copy reveal">
+            <p data-zh="过去十多年，我在人力资源与招聘一线工作，先后在海尔、蒙牛、Zepp Health 参与人才招聘和团队建设。长期贴近业务与人才，让我越来越清楚：招聘的核心不只是找到一个人，而是理解岗位背后的目标、候选人的方向，以及双方能否共同创造长期价值。" data-en="For more than a decade, I have worked in HR and recruiting, including talent roles at Haier, Mengniu, and Zepp Health. Working closely with hiring teams and candidates taught me that recruiting is more than filling a role: it means understanding the business goal, the person's direction, and the value both sides can build together.">过去十多年，我在人力资源与招聘一线工作，先后在海尔、蒙牛、Zepp Health 参与人才招聘和团队建设。长期贴近业务与人才，让我越来越清楚：招聘的核心不只是找到一个人，而是理解岗位背后的目标、候选人的方向，以及双方能否共同创造长期价值。</p>
+            <p data-zh="2021 年，我创办 B&amp;B Group，把人才寻访、雇主品牌和职业发展服务放在同一张图里。我希望企业能更真实地呈现工作，人才也能更清楚地看见机会，最终让彼此适合的人走到一起。" data-en="In 2021, I founded B&amp;B Group to bring executive search, employer brand, and career development together. I want organizations to show work as it is, and people to see opportunities more clearly—so the right people can find one another.">2021 年，我创办 B&amp;B Group，把人才寻访、雇主品牌和职业发展服务放在同一张图里。我希望企业能更真实地呈现工作，人才也能更清楚地看见机会，最终让彼此适合的人走到一起。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="practice" aria-labelledby="practice-title">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-index" data-zh="02 / 我的实践" data-en="02 / Practice">02 / 我的实践</p>
+            <h2 id="practice-title" data-zh="让人才与组织，更清楚地找到彼此。" data-en="Helping people and organizations find the right fit.">让人才与组织，更清楚地找到彼此。</h2>
+          </div>
+          <p class="section-lede" data-zh="围绕企业的关键人才需求和个人的职业选择，提供从理解、判断到连接的长期服务。" data-en="Long-term support for organizations hiring key talent and people making important career choices—from understanding to decision to connection.">围绕企业的关键人才需求和个人的职业选择，提供从理解、判断到连接的长期服务。</p>
+        </div>
+        <div class="practice-grid">
+          <article class="practice-card reveal">
+            <span class="practice-number">01 / SEARCH</span>
+            <h3 data-zh="关键人才寻访" data-en="Executive search">关键人才寻访</h3>
+            <p data-zh="从业务目标和岗位价值出发，协助企业识别、接触并评估关键人才，减少模糊需求带来的反复与错配。" data-en="Starting with business goals and role value, we help identify, engage, and assess key talent—reducing friction and mismatches caused by unclear hiring needs.">从业务目标和岗位价值出发，协助企业识别、接触并评估关键人才，减少模糊需求带来的反复与错配。</p>
+            <span class="practice-tag" data-zh="猎帮帮 · 高端人才服务" data-en="Liebangbang · Talent services">猎帮帮 · 高端人才服务</span>
+          </article>
+          <article class="practice-card reveal">
+            <span class="practice-number">02 / EMPLOYER BRAND</span>
+            <h3 data-zh="雇主品牌建设" data-en="Employer brand">雇主品牌建设</h3>
+            <p data-zh="以真实工作场景、员工故事和岗位价值为内容，让候选人看懂组织的方向、文化与工作体验。" data-en="Using real work, employee stories, and role context to help candidates understand an organization's direction, culture, and everyday experience.">以真实工作场景、员工故事和岗位价值为内容，让候选人看懂组织的方向、文化与工作体验。</p>
+            <span class="practice-tag" data-zh="企秀秀 · 真实雇主表达" data-en="Qixiuxiu · Authentic employer stories">企秀秀 · 真实雇主表达</span>
+          </article>
+          <article class="practice-card reveal">
+            <span class="practice-number">03 / CAREER</span>
+            <h3 data-zh="职业发展咨询" data-en="Career advisory">职业发展咨询</h3>
+            <p data-zh="帮助专业人士梳理职业方向、评估机会与个人适配度，在重要选择面前建立更清晰的判断。" data-en="Helping professionals clarify direction, assess opportunities and fit, and make more considered career decisions.">帮助专业人士梳理职业方向、评估机会与个人适配度，在重要选择面前建立更清晰的判断。</p>
+            <span class="practice-tag" data-zh="职班班 · 职业成长服务" data-en="Zhibanban · Career development">职班班 · 职业成长服务</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section belief-section" aria-labelledby="belief-title">
+      <div class="shell belief-layout">
+        <div class="reveal">
+          <p class="section-index" data-zh="03 / 我的坚持" data-en="03 / What I believe">03 / 我的坚持</p>
+          <h2 id="belief-title" data-zh="真实，才能建立理解；理解，才能带来好的连接。" data-en="Truth builds understanding. Understanding creates better connections.">真实，才能建立理解；理解，才能带来好的连接。</h2>
+          <p class="belief-copy" data-zh="好的雇主品牌不是一层包装，好的招聘也不是一次简单撮合。它们都始于坦诚呈现、认真倾听与对彼此价值的尊重。" data-en="A good employer brand is built through lived experience. Good recruiting takes more than an introduction. Both begin with honest communication, careful listening, and respect for each side's value.">好的雇主品牌不是一层包装，好的招聘也不是一次简单撮合。它们都始于坦诚呈现、认真倾听与对彼此价值的尊重。</p>
+        </div>
+        <ul class="belief-list reveal">
+          <li><span>01</span><span data-zh="把真实工作讲清楚" data-en="Make real work visible">把真实工作讲清楚</span></li>
+          <li><span>02</span><span data-zh="让人才与组织双向选择" data-en="Make choice mutual">让人才与组织双向选择</span></li>
+          <li><span>03</span><span data-zh="为长期成长建立连接" data-en="Build for long-term growth">为长期成长建立连接</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-index" data-zh="04 / 经历" data-en="04 / Experience">04 / 经历</p>
+            <h2 id="experience-title" data-zh="从企业招聘走向人才与组织服务。" data-en="From in-house recruiting to talent services.">从企业招聘走向人才与组织服务。</h2>
+          </div>
+          <p class="section-lede" data-zh="每一段经历，都让我更靠近人才决策背后的真实问题。" data-en="Each role brought me closer to the real questions behind talent decisions.">每一段经历，都让我更靠近人才决策背后的真实问题。</p>
+        </div>
+        <div class="timeline reveal">
+          <article class="timeline-row"><div class="timeline-time">2021 — 至今</div><h3>B&amp;B Group · 创始人</h3><p data-zh="人才寻访、雇主品牌与职业发展服务。" data-en="Executive search, employer brand, and career development.">人才寻访、雇主品牌与职业发展服务。</p></article>
+          <article class="timeline-row"><div class="timeline-time">2019 — 2020</div><h3>Zepp Health</h3><p data-zh="招聘运营管理 · 北京" data-en="Recruitment Operations Manager · Beijing">招聘运营管理 · 北京</p></article>
+          <article class="timeline-row"><div class="timeline-time">2018 — 2019</div><h3 data-zh="蒙牛集团" data-en="Mengniu Group">蒙牛集团</h3><p data-zh="集团高级招聘经理" data-en="Senior Recruiting Manager">集团高级招聘经理</p></article>
+          <article class="timeline-row"><div class="timeline-time">2015 — 2018</div><h3 data-zh="海尔集团" data-en="Haier Group">海尔集团</h3><p data-zh="人力资源管理 · 招聘政策、渠道与校园招聘" data-en="HRM · Recruiting policy, channels, and campus hiring">人力资源管理 · 招聘政策、渠道与校园招聘</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="writing" aria-labelledby="writing-title">
+      <div class="shell">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-index" data-zh="05 / 观点记录" data-en="05 / Writing">05 / 观点记录</p>
+            <h2 id="writing-title" data-zh="持续记录人才、工作与组织。" data-en="Notes on talent, work, and organizations.">持续记录人才、工作与组织。</h2>
+          </div>
+          <p class="section-lede" data-zh="在雇主品牌专栏里，我写职场选择、人才价值，以及人与组织如何更好地理解彼此。" data-en="In my newsletter, I write about career choices, talent value, and how people and organizations can understand one another.">在雇主品牌专栏里，我写职场选择、人才价值，以及人与组织如何更好地理解彼此。</p>
+        </div>
+        <div class="writing-grid">
+          <a class="writing-card reveal" href="https://www.linkedin.com/pulse/%E8%81%8C%E5%9C%BA%E7%9A%84%E6%8A%A4%E5%9F%8E%E6%B2%B3-yanqing-wei-%E9%AD%8F%E5%BD%A6%E5%8D%BF--ykprc/" target="_blank" rel="noopener noreferrer">
+            <div><span class="writing-meta" data-zh="AI 与人才" data-en="AI &amp; talent">AI 与人才</span><h3 data-zh="职场的护城河" data-en="The moat of a career">职场的护城河</h3></div>
+            <span class="writing-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="writing-card reveal" href="https://www.linkedin.com/pulse/%E8%81%8C%E5%9C%BA%E7%9A%84%E6%98%8E%E7%89%8C-yanqing-wei-kwjye/" target="_blank" rel="noopener noreferrer">
+            <div><span class="writing-meta" data-zh="招聘与匹配" data-en="Hiring &amp; fit">招聘与匹配</span><h3 data-zh="职场的明牌" data-en="The open card at work">职场的明牌</h3></div>
+            <span class="writing-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="writing-card reveal" href="https://www.linkedin.com/pulse/%E8%81%8C%E5%9C%BA%E7%9A%84%E7%BC%9D%E9%9A%99-yanqing-wei-%E9%AD%8F%E5%BD%A6%E5%8D%BF--fpu2e/" target="_blank" rel="noopener noreferrer">
+            <div><span class="writing-meta" data-zh="职业选择" data-en="Career choices">职业选择</span><h3 data-zh="职场的缝隙" data-en="The gaps at work">职场的缝隙</h3></div>
+            <span class="writing-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="writing-more reveal">
+          <a class="button button-secondary" href="https://www.linkedin.com/newsletters/%E9%9B%87%E4%B8%BB%E5%93%81%E7%89%8C-7060518033194168320/" target="_blank" rel="noopener noreferrer">
+            <span data-zh="阅读雇主品牌专栏" data-en="Read the newsletter">阅读雇主品牌专栏</span><span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-layout">
+        <div class="reveal">
+          <p class="section-index" data-zh="06 / 联系" data-en="06 / Contact">06 / 联系</p>
+          <h2 id="contact-title" data-zh="从一次坦诚的交流开始。" data-en="Start with an honest conversation.">从一次坦诚的交流开始。</h2>
+          <p class="contact-copy" data-zh="如果你正在思考关键人才、雇主品牌，或自己的下一步职业选择，欢迎和我聊聊。" data-en="If you are thinking about key talent, employer brand, or your next career move, I would be glad to talk.">如果你正在思考关键人才、雇主品牌，或自己的下一步职业选择，欢迎和我聊聊。</p>
+        </div>
+        <div class="contact-list reveal">
+          <a class="contact-link" href="mailto:job@liebangbang.com"><span>Email</span><strong>job@liebangbang.com ↗</strong></a>
+          <a class="contact-link" href="https://www.linkedin.com/in/weiyanqing/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Yanqing Wei ↗</strong></a>
+          <a class="contact-link" href="https://github.com/liebangbang" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>liebangbang ↗</strong></a>
+          <a class="contact-link" href="https://bestlinkbest.com/zh/" target="_blank" rel="noopener noreferrer"><span>B&amp;B Group</span><strong data-zh="访问公司网站 ↗" data-en="Visit website ↗">访问公司网站 ↗</strong></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <span>© 2026 魏彦卿 Yanqing Wei · B&amp;B Group</span>
+      <div class="footer-links">
+        <a href="#top" data-zh="回到顶部 ↑" data-en="Back to top ↑">回到顶部 ↑</a>
+        <a href="https://weiyanqing.net/">weiyanqing.net</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const languageToggle = document.querySelector("#language-toggle");
+    const translated = document.querySelectorAll("[data-zh][data-en]");
+    languageToggle.addEventListener("click", () => {
+      const nextLanguage = document.documentElement.lang === "zh-CN" ? "en" : "zh-CN";
+      const key = nextLanguage === "zh-CN" ? "zh" : "en";
+      document.documentElement.lang = nextLanguage;
+      translated.forEach((element) => { element.textContent = element.dataset[key]; });
+      languageToggle.textContent = nextLanguage === "zh-CN" ? "EN" : "中文";
+      languageToggle.setAttribute("aria-pressed", nextLanguage === "en" ? "true" : "false");
+      languageToggle.setAttribute("aria-label", nextLanguage === "zh-CN" ? "Switch language" : "切换语言");
+    });
+
+    const revealItems = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealItems.forEach((item) => observer.observe(item));
+    } else {
+      revealItems.forEach((item) => item.classList.add("is-visible"));
+    }
+  </script>
 </body>
 </html>
-
