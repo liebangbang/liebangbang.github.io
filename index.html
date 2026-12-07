@@ -507,6 +507,21 @@
       .hero h1 { font-size: clamp(30px, 9.4vw, 44px); }
     }
 
+
+    /* One continuous canvas: distinguish sections with spacing and fine rules, not fills. */
+    :root { --surface: transparent; --green-soft: transparent; }
+    .hero::before { background: none; }
+    .about-aside { background: transparent; border-left: 2px solid var(--line); }
+    .practice-card, .practice-card + .practice-card { background: transparent; }
+    .practice-tag { background: transparent; border: 1px solid var(--line); }
+    .ticker, .belief-section, .contact-section, footer { background: var(--paper); }
+    .belief-section { color: var(--ink); }
+    .belief-section .section-index, .belief-list span { color: var(--muted); }
+    .belief-copy { color: var(--muted); }
+    .belief-list, .belief-list li { border-color: var(--line); }
+    .writing-card { background: transparent; }
+    .photo-note { background: var(--paper); border: 1px solid var(--line); }
+
   </style>
   <script>document.documentElement.classList.add("js");</script>
 </head>
