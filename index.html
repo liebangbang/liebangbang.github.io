@@ -467,6 +467,26 @@
       .writing-card { min-height: 165px; padding: 18px; }
     }
 
+    /* Editorial typography refinement: balanced headings and intentional line breaks. */
+    .section-heading h2 {
+      max-width: 1000px;
+      font-size: clamp(32px, 3.5vw, 48px);
+      text-wrap: balance;
+    }
+    .belief-section h2 {
+      max-width: 720px;
+      font-size: clamp(34px, 3vw, 40px);
+      line-height: 1.28;
+    }
+    .contact-section h2 {
+      max-width: 820px;
+      font-size: clamp(32px, 3.3vw, 48px);
+      line-height: 1.28;
+    }
+    @media (max-width: 600px) {
+      .section-heading h2 { font-size: 34px; }
+      .belief-section h2, .contact-section h2 { font-size: 32px; }
+    }
   </style>
   <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -575,7 +595,7 @@
       <div class="shell belief-layout">
         <div class="reveal">
           <p class="section-index" data-zh="03 / 我的坚持" data-en="03 / What I believe">03 / 我的坚持</p>
-          <h2 id="belief-title" data-zh="真实，才能建立理解；理解，才能带来好的连接。" data-en="Truth builds understanding. Understanding creates better connections.">真实，才能建立理解；理解，才能带来好的连接。</h2>
+          <h2 id="belief-title"><span data-zh="真实，才能建立理解；" data-en="Truth builds understanding;">真实，才能建立理解；</span><br><span data-zh="理解，才能带来好的连接。" data-en="understanding builds connection.">理解，才能带来好的连接。</span></h2>
           <p class="belief-copy" data-zh="好的雇主品牌不是一层包装，好的招聘也不是一次简单撮合。它们都始于坦诚呈现、认真倾听与对彼此价值的尊重。" data-en="A good employer brand is built through lived experience. Good recruiting takes more than an introduction. Both begin with honest communication, careful listening, and respect for each side's value.">好的雇主品牌不是一层包装，好的招聘也不是一次简单撮合。它们都始于坦诚呈现、认真倾听与对彼此价值的尊重。</p>
         </div>
         <ul class="belief-list reveal">
@@ -639,7 +659,7 @@
       <div class="shell contact-layout">
         <div class="reveal">
           <p class="section-index" data-zh="06 / 联系" data-en="06 / Contact">06 / 联系</p>
-          <h2 id="contact-title" data-zh="从一次坦诚的交流开始。" data-en="Start with an honest conversation.">从一次坦诚的交流开始。</h2>
+          <h2 id="contact-title"><span data-zh="从一次坦诚的" data-en="Start with an honest">从一次坦诚的</span><br><span data-zh="交流开始。" data-en="conversation.">交流开始。</span></h2>
           <p class="contact-copy" data-zh="如果你正在思考关键人才、雇主品牌，或自己的下一步职业选择，欢迎和我聊聊。" data-en="If you are thinking about key talent, employer brand, or your next career move, I would be glad to talk.">如果你正在思考关键人才、雇主品牌，或自己的下一步职业选择，欢迎和我聊聊。</p>
         </div>
         <div class="contact-list reveal">
